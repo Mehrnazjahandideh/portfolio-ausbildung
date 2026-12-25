@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">MJ — Mehrnaz Jahandideh</title>
+  <rect x="3" y="3" width="94" height="94" rx="4" fill="#111216" stroke="#c8102e" stroke-opacity=".48" stroke-width="1.5"/>
+  <path d="M11 76 20 25h7l10 32 10-32h7l9 51h-9l-6-34-8 26h-6l-8-26-6 34z" fill="#c8102e" opacity=".95"/>
+  <path d="M79 25h9v35c0 11-5 17-13 17-5 0-9-2-11-6l6-6c1 3 3 4 5 4 3 0 4-3 4-9z" fill="#f04455" opacity=".95"/>
+</svg>
